@@ -1,0 +1,17 @@
+:root {
+  /* Primary colors */
+  --color-primary: #6a89a7;
+  --color-secondary: #bdddfc;
+  --color-tertiary: #88bdf2;
+  --color-accent: #384959;
+
+  /* Backgrounds */
+  --color-bg: #ffffff;
+
+
+  /* Text */
+  --color-text-light: rgb(0, 0, 0);
+  --color-text-dark:  rgb(255, 255, 255);
+  /*hover*/
+    --color-hover:blue;
+}
