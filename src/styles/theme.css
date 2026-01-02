@@ -1,17 +1,28 @@
 :root {
   /* Primary colors */
-  --color-primary: #6a89a7;
-  --color-secondary: #bdddfc;
-  --color-tertiary: #88bdf2;
-  --color-accent: #384959;
+  --color-primary: #10002B;
+  --color-secondary: #3C096C;
+  --color-tertiary: hsl(272, 63%, 46%);
+  --color-accent: #C77DFF;
 
   /* Backgrounds */
   --color-bg: #ffffff;
 
 
   /* Text */
-  --color-text-light: rgb(0, 0, 0);
-  --color-text-dark:  rgb(255, 255, 255);
+  --color-text-light: rgb(250, 250, 250);
+  --color-text-dark:  rgb(0, 0, 0);
+  
+  /*Navbar*/
+  --color-navbar-border:rgb(6, 6, 6);
   /*hover*/
-    --color-hover:blue;
-}
+    --color-hover:rgb(210, 115, 92);
+
+  /*Home Page Message*/
+    --color-Homepage-bg:rgba(2, 9, 34, 0.629);
+    --color-Homepage-border:rgb(0,0,0);
+    --color-Homepage-title:rgb(0,0,0);
+    --color-Homepage-text:rgb(0,0,0);
+    --color-Homepage-boxshadow:var(--color-Homepage-bg);
+    --color-Homepage-heading-border:rgb(0,0,0)
+  }

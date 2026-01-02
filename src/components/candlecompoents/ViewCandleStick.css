@@ -1,16 +1,18 @@
 .graph-viewport{
  background-color: rgb(44, 45, 47);
- position: absolute;
+ position: relative;
  display: flex;
  width:80vw;
  height:40vh;
- top: 50vh;
- left: 40vw;
- transform: translate(-50%,-50%);
+ top:5vh;
+ left:40vw;
+ transform: translateX(-50%);
  min-height: 350px;
  margin-left: 10vw;
  box-shadow: 0 0 5px rgb(44, 45, 47), 0 0  10px rgb(44, 45, 47),0 0 10px rgb(44, 45, 47);
+ border-radius: 15px;
  z-index: 1;
+ margin-bottom: 10%;
 
 }
 .left-panel{
